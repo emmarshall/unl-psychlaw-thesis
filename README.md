@@ -10,6 +10,8 @@ It also renders a de-identified PDF for masked review, and formats court cases, 
 
 The template was built for Emma W. Marshall's dissertation, *What to Suspect When They're Expecting* (University of Nebraska–Lincoln, 2026), and the sample chapters are short excerpts from it.
 
+**See the example:** [emmarshall.github.io/unl-thesis](https://emmarshall.github.io/unl-thesis/) shows the sample project rendered with this template, with the PDF and Word versions linked in the sidebar.
+
 ## Quick start
 
 ```bash
@@ -64,12 +66,13 @@ To publish the website with GitHub Pages, push the project to GitHub and set Pag
 
 ## Writing
 
-- **Citations:** `[@roese_vohs12]` for parenthetical, `@roese_vohs12` for narrative, `[-@Dobbs22]` for the year only, and `[@Katz67, p. 361]` for a pinpoint.
+- **Citations:** `[@roese_vohs12]` for parenthetical, `@roese_vohs12` for narrative, `[-@Dobbs22]` for the year only, and `[@Carpenter18, p. 303]` for a pinpoint.
 - **Cross-references:** label chapters `{#sec-name}`, tables `{#tbl-name}`, and figures `{#fig-name}`, then write `@sec-name`, `@tbl-name`, or `@fig-name`.
 - **Table and figure Notes:** write a paragraph that starts with `*Note.*` right after the table, or inside the figure's `:::` block before its title.
 - **Appendix figures:** start the label with `fig-app` and the appendix letter, such as `#fig-appA-flow`, so the figure is numbered A1 rather than A.1.
+- **Instrument lists:** add `.unl-instrument-lists` to an appendix heading, as in `A-appendix.qmd`, to keep item lists together with their labels in the Word version.
 - **Landscape pages:** wrap a wide table or figure in `::: {.landscape}` and `:::`.
 
-## Credits
+## Acknowledgments
 
-`unl-thesis` uses [apaquarto](https://github.com/wjschne/apaquarto) by W. Joel Schneider for APA citations and references. It is not an official University of Nebraska–Lincoln product. Check the Graduate College's current formatting requirements before you submit.
+This template is largely based on the work of others, including [apaquarto](https://github.com/wjschne/apaquarto) and the [Monash Quarto thesis template](https://github.com/quarto-monash/thesis).

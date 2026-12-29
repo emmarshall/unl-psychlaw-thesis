@@ -1,16 +1,6 @@
 # Psychological Background {#sec-psych}
 
-## Hindsight Bias
-
-Hindsight and outcome biases are important in legal decision-making contexts because the law often puts legal actors in the position of having to retrospectively assess and make sense of past events and associated decisions [@harley07; @rachlinski98]. The hindsight bias refers to the tendency for individuals with outcome knowledge to claim that they would have estimated a probability of occurrence for the reported outcome that is higher than they would have estimated in foresight, without the outcome information [@hawkins_hastie90; @roese_vohs12, pp. 411–412; @blank_etal08, pp. 1409–1410]. While precise definitions of the bias vary widely across disciplines and individual studies, decades of research has demonstrated that it is a robust phenomenon that can result in overconfident and myopic decision-making in various real-world contexts [@roese_vohs12; @fischhoff25].
-
-In an early empirical demonstration of the bias, @fischhoff75 provided individuals with a short story that had four possible outcomes. Some participants were told which outcome had actually occurred, while others received no outcome information. All individuals were then asked to assign the likelihood of each outcome occurring as if they had not received any outcome information. Participants who received outcome knowledge overestimated the likelihood that the known outcome would occur, even when they were explicitly instructed to ignore hindsight knowledge.
-
-### Components of Hindsight Bias
-
-Researchers have more formally conceptualized the term hindsight bias as comprising three distinct components: memory distortions, inevitability impressions, and foreseeability judgments [@roese_vohs12; @blank_etal08]. Each component reflects a different category of judgments that can be distorted by outcome knowledge.
-
-Roese and Vohs [-@roese_vohs12] also identified a hierarchical organization of these components based on complexity of the psychological processes involved (pp. 412–413; see @fig-hindsight-bias). The hierarchy is not a sequence that every hindsight judgment passes through, and limited research has examined how the three levels relate to one another.
+The hindsight bias refers to the tendency for individuals with outcome knowledge to claim that they would have estimated a probability of occurrence for the reported outcome that is higher than they would have estimated in foresight, without the outcome information [@hawkins_hastie90; @roese_vohs12, pp. 411–412]. In an early empirical demonstration of the bias, @fischhoff75 provided individuals with a short story that had four possible outcomes. Roese and Vohs [-@roese_vohs12] identified a hierarchical organization of its components (pp. 412–413; see @fig-hindsight-bias).
 
 ::: {#fig-hindsight-bias}
 
@@ -21,7 +11,3 @@ Roese and Vohs [-@roese_vohs12] also identified a hierarchical organization of t
 A Model of Hindsight Bias
 
 :::
-
-## Outcome Bias
-
-Outcome bias concerns the influence of outcome knowledge on evaluations of a decision's quality. Whereas hindsight bias concerns whether people think an outcome was predictable (probability judgment), outcome bias concerns whether people think a decision was good or bad based on how it turned out (quality judgment). An observer may believe that an outcome was difficult to predict and still judge the decision more harshly because it turned out badly. @baron_hershey88 distinguished this evaluative problem from hindsight bias by examining decisions for which participants received information about the available options and their probabilities. Across five experiments using medical decisions and monetary gambles, undergraduate participants evaluated decisions differently depending on their outcomes [@baron_hershey88, pp. 569–570].
