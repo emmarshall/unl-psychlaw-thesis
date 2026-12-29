@@ -1,0 +1,126 @@
+title: UNL Thesis Format Template
+author: Emma Marshall
+version: 3.5.2
+contributes:
+  formats:
+    common:
+      citeproc: false
+      csl: ../apaquarto/apa-law.csl
+      link-citations: true
+      fig-cap-location: top
+      tbl-cap-location: top
+      date-format: "MMMM, YYYY"
+      number-depth: 1
+      toc-depth: 3
+      number-sections: true
+      fig-height: 5
+      fig-width: 8
+      language:
+        citation-last-author-separator: "and"
+        figure-table-note: "Note"
+      knitr:
+        opts_chunk:
+          echo: false
+          warning: false
+          message: false
+      filters:
+        - at: pre-ast
+          path: unl-text-fixes.lua
+        - unl-chapter-headings.lua
+        - unl-apa.lua
+        - at: post-render
+          path: unl-docx-apa-numbers.lua
+        - at: post-render
+          path: unl-appendix-figure-labels.lua
+        - at: post-render
+          path: unl-appendix-layout.lua
+        - at: post-render
+          path: unl-cite-order.lua
+        - at: post-render
+          path: ../apaquarto/citeprocr.lua
+        - at: post-render
+          path: ../apaquarto/apaandcite.lua
+        - at: post-render
+          path: dissapa-static-table.lua
+    pdf:
+      toc: false
+      lof: false
+      lot: false
+      documentclass: report
+      pdf-engine: xelatex
+      papersize: letter
+      fontsize: 12pt
+      indent: true
+      geometry:
+        - top=1in
+        - bottom=1in
+        - left=1.5in
+        - right=1in
+        - includehead
+        - headheight=15pt
+        - headsep=0.25in
+      block-headings: false
+      colorlinks: true
+      linestretch: 2
+      classoption:
+        - oneside
+      template-partials:
+        - "before-title.tex"
+        - "title.tex"
+      filters:
+        - at: pre-ast
+          path: landscape-mark.lua
+        - at: pre-quarto
+          path: pdf-tables.lua
+        - at: post-quarto
+          path: unl-mask.lua
+        - at: post-render
+          path: longtblr-float.lua
+        - at: post-render
+          path: fignote.lua
+        - at: post-render
+          path: landscape.lua
+        - at: post-render
+          path: tblr-font.lua
+    html:
+      theme:
+        - cosmo
+        - unl-apa.scss
+      fontsize: 16px
+      mainfont: "Merriweather, serif"
+      code-link: true
+      toc-title: "<b>Sections</b>"
+      html-math-method: katex
+      filters:
+        - at: post-render
+          path: unl-apa-html.lua
+      published-title: "Last updated"
+      format-resources:
+        - fonts.html
+      include-in-header:
+        file: fonts.html
+      include-after-body:
+        - file: unl-downloads.html
+        - file: unl-appendix-xrefs.html
+    docx:
+      reference-doc: reference.docx
+      toc: false
+      toc-depth: 3
+      number-sections: true
+      filters:
+        - unl-frontmatter.lua
+        - at: post-render
+          path: unl-docx-tables.lua
+        - at: pre-ast
+          path: landscape-mark.lua
+        - at: post-render
+          path: unl-docx-floats.lua
+        - at: post-render
+          path: unl-docx-apa.lua
+        - at: post-render
+          path: landscape.lua
+        - at: post-render
+          path: unl-docx-pages.lua
+      knitr:
+        opts_chunk:
+          dev: ragg_png

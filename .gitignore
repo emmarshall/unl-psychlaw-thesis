@@ -1,0 +1,15 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+**/*.quarto_ipynb
+*_files/
+*.rmarkdown
+
+.DS_Store
+~$*
+
+_deidentified/
+book_render_deidentified.log

@@ -1,0 +1,15 @@
+# General Discussion {#sec-discussion}
+
+Across four studies, I examined (a) what people regarded as evidence of a pregnancy-related crime and when they considered it sufficient for a search or arrest, (b) how abortion and gender attitudes related to these judgments, and (c) whether outcome knowledge changed evaluations of the earlier evidence, the detective's decision, and the woman's conduct. Knowing how the investigation turned out influenced participants' likelihood judgments in Study 1 and Study 2, despite instructions to evaluate only the evidence available beforehand. However, the effects on probable cause rulings were less consistent.
+
+## Hindsight and Outcome Bias
+
+Results indicated that, in Study 1, participants' knowledge of the outcome of the search interfered with their ability to judge the situation from a forward-looking perspective. Those told that the search uncovered evidence of a self-managed abortion or a financial crime believed that finding the corresponding evidence had been more likely than did those without outcome information. Moreover, consistent with earlier research on hindsight bias, causal reasoning and sense-making activity may have played a role in eliciting the bias [@nestler_etal08; @pezzo03; @yopchick_kim12].
+
+## Limitations and Future Directions
+
+However, the present findings concern individual judgments and do not establish how outcome knowledge would affect decisions in actual investigations or court proceedings. I used written materials to preserve internal validity and comparability with earlier hindsight research, at the expense of some features of those proceedings. The mock jurors in Study 2 did not deliberate, and participants in Study 1 ruled on the affidavit itself rather than reviewing a magistrate's decision to issue a warrant. Their task more closely resembles de novo review of probable cause for a warrantless search than review of an existing warrant, for which courts give the issuing magistrate "great deference" [@Illinois83, p. 236; @Ornelas96, p. 699].
+
+## Conclusion
+
+The Fourth Amendment's protection of privacy operates through limits on how officials investigate suspected crimes [@joh22]. In pregnancy-loss investigations, applying those limits requires commonsense inferences about conduct that various actors may interpret differently. Disagreement about what constitutes abortion [@vandevusse_etal23] and when a woman deserves blame may complicate those inferences, while knowledge of the investigation's outcome can change what the earlier evidence appears to show.

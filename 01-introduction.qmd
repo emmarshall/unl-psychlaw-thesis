@@ -1,0 +1,17 @@
+# Introduction {#sec-intro}
+
+When the Supreme Court eliminated the federal constitutional right to legal abortion access in *Dobbs v. Jackson Women's Health Organization* [-@Dobbs22], the ability of state governments to regulate and criminalize pregnancy outcomes expanded overnight. In a matter of days, anti-abortion lawmakers in eight states successfully re-criminalized abortion at all stages of pregnancy, with limited or no exceptions [@huq_wexler22]. Within a year, the number of states increased to 13, with several other states already poised to follow suit [@baden_driver23]. Today 13 states enforce near-total abortion bans, while 12 others restrict legal access to before most people even know they are pregnant, resulting in a confusing patchwork of nationwide restrictions [@abortionmap26; @Interactive25].
+
+This rapid expansion of legal risk for abortion-related activities creates uncertainty about how other remaining constitutional privacy protections—namely the Fourth Amendment right to be free from unreasonable government searches and seizures [@US92]—will operate in cases involving people suspected of abortion-adjacent crimes in the wake of *Dobbs*.^[A footnote. Footnotes appear at the bottom of the page in the PDF and Word versions and at the end of the page on the website.]
+
+## About These Samples
+
+The chapters and the appendix in this template follow the usual shape of an empirical dissertation in psychology and law, and their text is short excerpts from a dissertation written with it. Replace them with your own chapters and list the new files under `chapters` and `appendices` in `_quarto.yml`. Each one also shows a part of the format:
+
+- @sec-legal: a block quote, and citations of the Constitution and court cases with pinpoint pages.
+- @sec-psych: a literature review with narrative and parenthetical citations, and a figure with a Note (@fig-hindsight-bias).
+- @sec-studies: an APA table with a Note (@tbl-studies), headings at every level, and statistics written from R.
+- @sec-discussion: a seriated list in a sentence, and the usual closing sections.
+- @sec-appA: an appendix with a numbered item list, a response scale, and an appendix figure (@fig-appA-flow).
+
+Cross-references such as these are written as `@sec-legal`, `@tbl-studies`, and `@fig-hindsight-bias`, and Quarto fills in the numbers in every format.

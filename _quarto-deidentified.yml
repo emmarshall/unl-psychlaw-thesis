@@ -1,0 +1,27 @@
+# The de-identified PDF copy, read only by render-deidentified.sh:
+#     quarto render --profile deidentified --to unl-thesis-pdf
+# An ordinary render never reads this file. See _extensions/unl-thesis/README.md.
+# The render stops with a failed check if an entry below matches nothing, so list only what is in your text.
+
+project:
+  output-dir: _deidentified
+
+mask: true
+
+mask-sections:
+  - Copyright Notice
+  - Dedication
+  - Acknowledgments
+  - Grant Information
+
+# Citation keys of your own work, shown as "Masked Citation (n.d.)", e.g. [smith24, smith_jones25]
+masked-citations: []
+
+# Links whose address contains one of these strings are removed, e.g. ["//osf.io/", "github.com/yourname"]
+mask-links: []
+mask-link-text: "[link removed for masked review]"
+
+# Phrases to replace, e.g.
+#   - find: "University of Nebraska–Lincoln"
+#     replace: "[university name removed]"
+mask-text: []

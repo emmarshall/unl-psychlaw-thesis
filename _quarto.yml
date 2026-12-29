@@ -1,0 +1,36 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Title of the Dissertation: Subtitle After the Colon"
+  author: "Your Name"
+  chapters:
+    - index.qmd
+    - 01-introduction.qmd
+    - 02-legal-background.qmd
+    - 03-psychology-background.qmd
+    - 04-empirical-studies.qmd
+    - 05-discussion.qmd
+    - refs.qmd
+  appendices:
+    - A-appendix.qmd
+  sidebar:
+    style: "docked"
+  downloads: [pdf, docx]
+
+bibliography: references.bib
+csl: apa-law.csl
+
+document-type: "dissertation"
+degreetype: "Doctor of Philosophy"
+degree-abbreviation: "Ph.D."
+major: "Psychology"
+advisor: "Your Advisor"
+defense-date: "May, 2027"
+affiliation: "Department of Psychology"
+
+format:
+  unl-thesis-html: default
+  unl-thesis-pdf: default
+  unl-thesis-docx: default

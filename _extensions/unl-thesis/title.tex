@@ -1,0 +1,79 @@
+% title.tex: UNL title page (pandoc template partial).
+\def\maketitle{%
+\pagenumbering{roman}%
+\thispagestyle{empty}%
+\begingroup
+\centering\normalfont\normalsize
+$if(linestretch)$
+\setstretch{$linestretch$}%
+$endif$
+\MakeUppercase{$title$}\par
+\vfill
+by\par
+\vfill
+$author$\par
+\vfill
+A \MakeUppercase{$if(document-type)$$document-type$$else$dissertation$endif$}\par
+\vfill
+Presented to the Faculty of\par
+The Graduate College at the University of Nebraska\par
+In Partial Fulfillment of Requirements\par
+For the Degree of $degreetype$\par
+\vfill
+Major: $major$\par
+$if(specialization)$
+($specialization$)\par
+$endif$
+\vfill
+$if(coadvisor)$
+Under the Supervision of Professors $advisor$ \& $coadvisor$\par
+$else$
+Under the Supervision of Professor $advisor$\par
+$endif$
+\vfill
+Lincoln, Nebraska\par
+\vfill
+$defense-date$\par
+\endgroup
+\newpage
+}
+$if(mask)$
+% De-identified copy (mask: true): the title page carries no author, advisor, or institution.
+\def\maketitle{%
+\pagenumbering{roman}%
+\thispagestyle{empty}%
+\begingroup
+\centering\normalfont\normalsize
+$if(linestretch)$
+\setstretch{$linestretch$}%
+$endif$
+\MakeUppercase{$title$}\par
+\vfill
+A \MakeUppercase{$if(document-type)$$document-type$$else$dissertation$endif$}\par
+\vfill
+For the Degree of $degreetype$\par
+\vfill
+Major: $major$\par
+$if(specialization)$
+($specialization$)\par
+$endif$
+\vfill
+$defense-date$\par
+\endgroup
+\newpage
+}
+$endif$
+
+$if(title)$
+\title{$title$}
+$endif$
+$if(subtitle)$
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{%
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{$subtitle$}
+$endif$
+\date{$date$}

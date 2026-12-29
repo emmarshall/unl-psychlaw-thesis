@@ -1,0 +1,47 @@
+# Empirical Studies {#sec-studies}
+
+The legal system often requires individuals to retrospectively assess events and apply complex legal standards in hindsight [@harley07; @rachlinski98]. For example, incriminating evidence found during a search cannot supply probable cause that was missing before it began [@United48, p. 595]. However, a large body of research in psychology shows that knowledge of an outcome can lead to inaccurate judgments of the past [@fischhoff75; @hawkins_hastie90]. When individuals receive outcome information, they strive to understand what happened and often reinterpret the events that preceded it in a way that makes its occurrence appear more inevitable or foreseeable than it would have been beforehand [@nestler_etal08; @pezzo03; @roese_vohs12].
+
+Two pilot studies and two main studies address these questions (@tbl-studies).
+
+| Study | *N* | Setting | Information learned after the police acted |
+|:-----------------|----:|:--------------------------|:--------------------------|
+| Pilot Study 1 | 81 | Narratives about four abortion-related crimes; card sort of 20 pregnancy-related scenarios | None |
+| Pilot Study 2 | 309 | Three search warrant affidavits informed by the Pilot Study 1 narratives | Self-managed abortion evidence or unrelated financial-crime evidence |
+| Study 1 | 398 | One search warrant affidavit adapted from Pilot Study 2 | None, self-managed abortion evidence, or unrelated financial-crime evidence |
+| Study 2 | 320 | Juror in a § 1983 false-arrest suit after a pregnancy loss | No cause determined, a self-managed abortion, or a non-criminal miscarriage |
+
+: Setting, Sample Size, and Information Varied by Study {#tbl-studies}
+
+*Note.* All participants were U.S. adults recruited through Prolific. Each study was preregistered on the Open Science Framework.
+
+## Study 1
+
+Chapter titles are centered, bold, and in capitals in the PDF, with the chapter number. A heading marked `##` is flush left and bold. Use one for each study.
+
+### Method
+
+A `###` heading is flush left, bold, and italic.
+
+#### Participants
+
+A `####` heading runs into the paragraph that follows it, indented and bold, and the template adds the final period.
+
+##### Materials
+
+A `#####` heading runs in as well, in bold italics.
+
+### Results
+
+Statistics can be computed in R and written into the text with inline code, so the numbers in the text always match the analysis. This example uses R's built-in `mtcars` data:
+
+```{r}
+#| label: example-t-test
+#| include: false
+tt <- t.test(mpg ~ am, data = mtcars)
+apa_p <- function(p) if (p < .001) "< .001" else paste("=", sub("^0", "", sprintf("%.3f", p)))
+```
+
+Cars with manual transmissions got more miles per gallon (*M* = `r sprintf("%.2f", tt$estimate[2])`) than cars with automatic transmissions (*M* = `r sprintf("%.2f", tt$estimate[1])`), *t*(`r sprintf("%.2f", tt$parameter)`) = `r sprintf("%.2f", abs(tt$statistic))`, *p* `r apa_p(tt$p.value)`.
+
+Tables made by an R chunk work the same way as the table above: give the chunk a `#| label:` that starts with `tbl-` and a `#| tbl-cap:`, and put the `*Note.*` paragraph right after the chunk.

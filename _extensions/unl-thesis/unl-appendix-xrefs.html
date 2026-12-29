@@ -1,0 +1,14 @@
+<script>
+// unl-appendix-xrefs.html (unl-thesis extension). HTML only.
+// Links to appendix figures (labels starting with fig-app) read "Figure A1" rather than "Figure A.1",
+// matching their captions. Quarto fills in these link texts after the Lua filters run.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a.quarto-xref[href*='#fig-app']").forEach(function (a) {
+    var walker = document.createTreeWalker(a, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      var n = walker.currentNode;
+      n.textContent = n.textContent.replace(/\b([A-Z])\.(\d+)\b/g, "$1$2");
+    }
+  });
+});
+</script>

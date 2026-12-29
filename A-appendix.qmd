@@ -1,0 +1,36 @@
+# Sample Measures {#sec-appA .unl-instrument-lists}
+
+Appendices are listed under `appendices` in `_quarto.yml` and lettered in order. The `.unl-instrument-lists` class on the appendix heading keeps item lists and their labels together in the Word version.
+
+## Modified Abortion Attitudes Scale {.unnumbered}
+
+Fourteen items rated on a 7-point scale [@sloan83]. The first five are shown here.
+
+*Instructions to participants:* "This is not a test. There are no wrong or right answers to any of the statements, so just answer as honestly as you can."
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Strongly disagree | Disagree | Somewhat disagree | Neither agree nor disagree | Somewhat agree | Agree | Strongly agree |
+
+1. The Supreme Court was correct to strike down legal abortions in the United States. (Modified post-*Dobbs* in 2022.)
+2. Abortion is a good way of solving an unwanted pregnancy.
+3. A mother should feel obligated to bear a child she has conceived.
+4. Abortion is wrong no matter what the circumstances are.
+5. A fetus is not a person until it can live outside its mother's body.
+
+## Participant Flow {.unnumbered}
+
+Appendix figures are numbered by appendix letter (Figure A1, A2, and so on) when their label starts with `fig-app`, as in @fig-appA-flow. A final period in an appendix figure title is dropped.
+
+::: {#fig-appA-flow}
+
+![](figures/participant-flow.png){fig-alt="Flow diagram of participants from recruitment through random assignment to four verdict conditions, with participants removed by the authenticity screen shown beside the top box." width="100%"}
+
+*Note.* Participants removed by the authenticity screen are shown beside the top box. Participants were randomly assigned to one of the four verdict conditions.
+
+Pilot Study 1 Participant Flow.
+
+:::
+
+::: {.unl-float-barrier}
+:::

@@ -1,0 +1,19 @@
+# Legal Background {#sec-legal}
+
+The Fourth Amendment to the U.S. Constitution reads:
+
+> The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized. [@US92]
+
+This text is unambiguously clear in at least two ways. First, it prohibits only unreasonable searches and seizures. Second, it establishes that probable cause is a precondition to a valid warrant [@davies08; @lafave12; @maclin93]. Yet in many other respects, the text raises more questions than it answers. What makes a government search or seizure unreasonable? How "probable" is probable cause? And what should happen when the government fails to meet these requirements?
+
+## What the Fourth Amendment Protects
+
+The central meaning of the Fourth Amendment according to the Supreme Court is reasonableness [@Riley14]. The Amendment's primary function is to "safeguard the privacy and security of individuals against arbitrary invasions by governmental officials" [@Camara67, p. 528; @Carpenter18, p. 303; see also @Silverman61a, p. 511]. It does this by placing obstacles in the way of overly pervasive police surveillance [@amsterdam74, pp. 366–367; @United48, p. 595].
+
+For searches, however, the Fourth Amendment's constraints do not apply when the government's actions do not invade a reasonable expectation of privacy. In *Olmstead*, the Court upheld a trespass principle, refusing to acknowledge that nonphysical intrusions triggered Fourth Amendment protections [@Olmstead28]. In *Katz*, however, FBI agents attached a listening device to the outside of a phone booth that the defendant regularly used for placing illegal gambling bets, and the Supreme Court held that this amounted to a search [@Katz67, pp. 348, 353, 354 n. 14].
+
+## Procedure, Not Substance
+
+Unlike the substantive decisional privacy rights once secured by *Roe v. Wade* [-@Roe73], the Fourth Amendment's protections are procedural. In practice, the scope and strength of the amendment's protections depend largely on how criminal activity is substantively defined [@stuntz01]. If the state of Nebraska were to pass a law criminalizing the act of dunking a cinnamon roll into chili, the Fourth Amendment would only require police to show probable cause that you had committed this culinary crime before they could get a warrant to search your home for evidence or arrest you for it. If you wanted to argue that the government does not have a legitimate interest in regulating the choices you make for yourself about chili, the Fourth Amendment would be generally uninterested [@stuntz01; @bellin11].
+
+Court cases, statutes, and constitutional provisions are formatted by `apa-law.csl` from ordinary Zotero entries. The cheat sheet in `_extensions/unl-thesis/README.md` lists the Zotero item type and fields for each kind of legal source.

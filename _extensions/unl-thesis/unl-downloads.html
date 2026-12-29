@@ -1,0 +1,44 @@
+<script>
+// unl-downloads.html (unl-thesis extension; 2026-10-15). HTML only.
+// The title page lists the book's PDF and Word versions beside its author and
+// date: a "Downloads" entry is added to the title block's listing, with the same
+// links as the side menu's download button (book: downloads: [pdf, docx] in
+// _quarto.yml). The side menu's "Download Docx" reads "Download Word". A page
+// with no download button, or with no listing under its title (the chapters),
+// is left as it is.
+document.addEventListener("DOMContentLoaded", function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll(
+    "a.sidebar-tools-main-item[href$='.pdf'], a.sidebar-tools-main-item[href$='.docx'], " +
+    "a.quarto-navigation-tool[href$='.pdf'], a.quarto-navigation-tool[href$='.docx']"));
+  links.forEach(function (a) {
+    a.childNodes.forEach(function (n) {
+      if (n.nodeType === 3) { n.textContent = n.textContent.replace("Docx", "Word"); }
+    });
+    ["title", "aria-label"].forEach(function (k) {
+      var v = a.getAttribute(k);
+      if (v) { a.setAttribute(k, v.replace("Docx", "Word")); }
+    });
+  });
+  var meta = document.querySelector(".quarto-title-meta");
+  if (!meta || !meta.querySelector(".quarto-title-meta-heading") || links.length === 0) { return; }
+  var item = document.createElement("div");
+  var heading = document.createElement("div");
+  heading.className = "quarto-title-meta-heading";
+  heading.textContent = "Downloads";
+  var contents = document.createElement("div");
+  contents.className = "quarto-title-meta-contents";
+  var p = document.createElement("p");
+  links.forEach(function (a, i) {
+    var href = a.getAttribute("href");
+    var link = document.createElement("a");
+    link.href = href;
+    link.textContent = /\.pdf$/i.test(href) ? "PDF" : "Word";
+    if (i > 0) { p.appendChild(document.createTextNode(" · ")); }
+    p.appendChild(link);
+  });
+  contents.appendChild(p);
+  item.appendChild(heading);
+  item.appendChild(contents);
+  meta.appendChild(item);
+});
+</script>

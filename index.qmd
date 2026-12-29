@@ -1,0 +1,397 @@
+::: {.content-visible unless-format="html"}
+
+# Title Page {- .unnumbered .unlisted}
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "docx"
+meta <- yaml::read_yaml(here::here("_quarto.yml"))
+title_upper <- stringr::str_to_upper(meta$book$title)
+author_name <- meta$book$author
+degree      <- meta$degreetype
+doc_type    <- toupper(if (is.null(meta[["document-type"]])) "dissertation" else meta[["document-type"]])
+major_field <- meta$major
+adviser     <- meta$advisor
+defense     <- meta[["defense-date"]]
+
+ctr <- function(txt) {
+  c(
+    '::: {custom-style="UNL Centered"}',
+    txt,
+    ':::'
+  )
+}
+blank <- ctr("\\")
+
+lines <- c(
+  ctr(title_upper),
+  '',
+  ctr('by'),
+  '',
+  ctr(author_name),
+  '',
+  ctr(paste('A', doc_type)),
+  '',
+  ctr('Presented to the Faculty of'),
+  '',
+  ctr('The Graduate College at the University of Nebraska'),
+  '',
+  ctr('In Partial Fulfillment of Requirements'),
+  '',
+  ctr(paste0('For the Degree of ', degree)),
+  '',
+  blank, '',
+  ctr(paste0('Major: ', major_field)),
+  '',
+  ctr(paste0('Under the Supervision of Professor ', adviser)),
+  '',
+  ctr('Lincoln, Nebraska'),
+  '',
+  ctr(defense),
+  '',
+  '{{< pagebreak >}}'
+)
+cat(paste(lines, collapse = "\n"))
+```
+
+# Abstract {- .unnumbered .unlisted}
+
+\thispagestyle{empty}
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "docx"
+meta <- yaml::read_yaml(here::here("_quarto.yml"))
+title_upper <- stringr::str_to_upper(meta$book$title)
+author_name <- meta$book$author
+adviser     <- meta$advisor
+defense     <- meta[["defense-date"]]
+year <- stringr::str_replace(defense, ".*?(\\d{4}).*", "\\1")
+abbrev <- if (is.null(meta[["degree-abbreviation"]])) "Ph.D." else meta[["degree-abbreviation"]]
+
+ctr <- function(txt) {
+  c('::: {custom-style="UNL Centered"}', txt, ':::')
+}
+blank <- ctr("\\")
+
+lines <- c(
+  ctr(title_upper),
+  '',
+  ctr(paste0(author_name, ', ', abbrev)),
+  '',
+  ctr(paste0('University of Nebraska, ', year)),
+  '',
+  ctr(paste0('Advisor: ', adviser)),
+  ''
+)
+cat(paste(lines, collapse = "\n"))
+```
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "latex"
+meta <- yaml::read_yaml(here::here("_quarto.yml"))
+title_upper <- stringr::str_to_upper(meta$book$title)
+author_name <- meta$book$author
+adviser     <- meta$advisor
+defense     <- meta[["defense-date"]]
+year <- stringr::str_replace(defense, ".*?(\\d{4}).*", "\\1")
+abbrev <- if (is.null(meta[["degree-abbreviation"]])) "Ph.D." else meta[["degree-abbreviation"]]
+
+lines <- c(
+  "\\begin{center}",
+  paste0("\\MakeUppercase{", meta$book$title, "}"),
+  "",
+  "\\vspace{1em}",
+  paste0(author_name, ", ", abbrev),
+  "",
+  "\\vspace{1em}",
+  paste0("University of Nebraska, ", year),
+  "\\end{center}",
+  "",
+  paste0("\\noindent Advisor: ", adviser),
+  "",
+  "\\vspace{2em}"
+)
+cat(paste(lines, collapse = "\n"))
+```
+
+{{< include _frontmatter-abstract.qmd >}}
+
+# Copyright Notice {-}
+
+```{r}
+#| output: asis
+meta <- yaml::read_yaml(here::here("_quarto.yml"))
+author_name <- meta$book$author
+cat("Copyright", format(Sys.Date(), "%Y,"), paste0(author_name, "."))
+```
+
+# Dedication {-}
+
+{{< include _frontmatter-dedication.qmd >}}
+
+# Acknowledgments {-}
+
+{{< include _frontmatter-acknowledgements.qmd >}}
+
+# Grant Information {-}
+
+{{< include _frontmatter-funding.qmd >}}
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "docx"
+cat("# Table of Contents {-}\n\n")
+```
+
+\tableofcontents
+
+```{=openxml}
+<w:sdt>
+  <w:sdtPr>
+    <w:docPartObj>
+      <w:docPartGallery w:val="Table of Contents"/>
+      <w:docPartUnique/>
+    </w:docPartObj>
+  </w:sdtPr>
+  <w:sdtContent>
+    <w:p>
+      <w:r>
+        <w:fldChar w:fldCharType="begin" w:dirty="true"/>
+      </w:r>
+      <w:r>
+        <w:instrText xml:space="preserve"> TOC \o "1-3" \h \z \u </w:instrText>
+      </w:r>
+      <w:r>
+        <w:fldChar w:fldCharType="separate"/>
+      </w:r>
+      <w:r>
+        <w:t>Right-click and choose "Update Field" to populate the table of contents.</w:t>
+      </w:r>
+      <w:r>
+        <w:fldChar w:fldCharType="end"/>
+      </w:r>
+    </w:p>
+  </w:sdtContent>
+</w:sdt>
+```
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "docx"
+cat("# List of Tables {-}\n\n")
+```
+
+\listoftables
+
+```{=openxml}
+<w:p>
+  <w:r>
+    <w:fldChar w:fldCharType="begin" w:dirty="true"/>
+  </w:r>
+  <w:r>
+    <w:instrText xml:space="preserve"> TOC \h \z \c "Table" </w:instrText>
+  </w:r>
+  <w:r>
+    <w:fldChar w:fldCharType="separate"/>
+  </w:r>
+  <w:r>
+    <w:t>Right-click and choose "Update Field" to populate the list of tables.</w:t>
+  </w:r>
+  <w:r>
+    <w:fldChar w:fldCharType="end"/>
+  </w:r>
+</w:p>
+```
+
+```{r}
+#| output: asis
+#| eval: !expr knitr::pandoc_to() == "docx"
+cat("# List of Figures {-}\n\n")
+```
+
+\listoffigures
+
+```{=openxml}
+<w:p>
+  <w:r>
+    <w:fldChar w:fldCharType="begin" w:dirty="true"/>
+  </w:r>
+  <w:r>
+    <w:instrText xml:space="preserve"> TOC \h \z \c "Figure" </w:instrText>
+  </w:r>
+  <w:r>
+    <w:fldChar w:fldCharType="separate"/>
+  </w:r>
+  <w:r>
+    <w:t>Right-click and choose "Update Field" to populate the list of figures.</w:t>
+  </w:r>
+  <w:r>
+    <w:fldChar w:fldCharType="end"/>
+  </w:r>
+</w:p>
+```
+
+:::
+
+::: {.content-visible when-format="html"}
+
+::: {.diss-cover}
+
+::: {.cover-hero}
+
+::: {.cover-eyebrow}
+Doctoral Dissertation · University of Nebraska–Lincoln
+:::
+
+::: {.cover-title role="heading" aria-level="1"}
+{{< meta title >}}
+:::
+
+::: {.cover-byline}
+{{< meta author >}} · {{< meta affiliation >}} · Advisor: {{< meta advisor >}}
+:::
+
+::: {.cover-lead}
+A one-paragraph summary of the project for website visitors: the question it asks, how it answers it, and why it matters. This landing section appears only on the website; the PDF and Word versions start with the UNL title page.
+:::
+
+::: {.cover-actions}
+[Start reading [→]{aria-hidden="true"}](01-introduction.qmd){.btn .btn-primary} [See the contents](#contents){.btn .btn-outline-primary}
+:::
+
+:::
+
+# Contents {#contents .unnumbered}
+
+::: {.cover-contents}
+
+::: {.cover-contents-col}
+[Chapters]{.cover-contents-label}
+
+1. [Introduction](01-introduction.qmd)
+2. [Legal Background](02-legal-background.qmd)
+3. [Psychological Background](03-psychology-background.qmd)
+4. [Empirical Studies](04-empirical-studies.qmd)
+5. [General Discussion](05-discussion.qmd)
+:::
+
+::: {.cover-contents-col}
+[Appendices]{.cover-contents-label}
+
+A.  [Sample Measures](A-appendix.qmd)
+
+[References](refs.qmd)
+:::
+
+:::
+
+# Additional Materials {.unnumbered}
+
+::: {.cover-grid .cover-links}
+
+::: {.cover-card}
+[Supplemental Materials]{.cover-card-title}
+
+Study materials, full analyses, and other files that do not belong in the main text.
+
+::: {.cover-card-actions}
+[Read online](https://example.com/){.btn .btn-outline-primary .btn-sm}
+:::
+:::
+
+::: {.cover-card}
+[Preregistrations]{.cover-card-title}
+
+Links to each study's preregistration on the Open Science Framework.
+
+::: {.cover-card-actions}
+[OSF project](https://osf.io/){.btn .btn-outline-primary .btn-sm}
+:::
+:::
+
+::: {.cover-card}
+[About the Author]{.cover-card-title}
+
+A personal or lab website.
+
+::: {.cover-card-actions}
+[Visit the website](https://example.com/){.btn .btn-outline-primary .btn-sm}
+:::
+:::
+
+:::
+
+# Reproducibility {.unnumbered}
+
+::: {.cover-repro}
+
+::: {.cover-badges}
+[[Built with]{.badge-label}[Quarto]{.badge-value}](https://quarto.org/){.cover-badge} [[Template]{.badge-label}[unl-thesis]{.badge-value}](https://github.com/emmarshall/unl-thesis){.cover-badge} [[Based on]{.badge-label}[apaquarto]{.badge-value}](https://github.com/wjschne/apaquarto){.cover-badge}
+:::
+
+The website, PDF, and Word versions are rendered from the same Quarto source with the unl-thesis template.
+
+```{r}
+#| label: cover-session-info
+#| output: asis
+local({
+  pkgs <- c("knitr", "rmarkdown", "yaml", "here", "stringr", "xml2")
+  ver <- function(p) tryCatch(as.character(utils::packageVersion(p)), error = function(e) "not installed")
+  quarto <- tryCatch({
+    bin <- Sys.getenv("QUARTO_BIN_PATH")
+    exe <- if (nzchar(bin)) file.path(bin, "quarto") else "quarto"
+    suppressWarnings(system2(exe, "--version", stdout = TRUE, stderr = FALSE))[1]
+  }, error = function(e) NA_character_)
+  os <- tryCatch(utils::sessionInfo()$running, error = function(e) NA_character_)
+  today <- Sys.Date()
+  info <- c(R = paste(R.version$major, R.version$minor, sep = "."),
+            Quarto = quarto, Platform = R.version$platform,
+            "Operating system" = os,
+            Rendered = paste0(format(today, "%B "), as.integer(format(today, "%d")), format(today, ", %Y")))
+  info <- info[!is.na(info) & nzchar(info)]
+  rows <- c(sprintf("| %s | %s |", names(info), info),
+            sprintf("| %s | %s |", pkgs, vapply(pkgs, ver, character(1))))
+  cat('<details class="cover-session">', "<summary>Session information</summary>", "",
+      "| Software | Version |", "|:---|:---|", rows, "", "</details>", "", sep = "\n")
+})
+```
+
+:::
+
+:::
+
+:::
+
+::: {.content-visible when-format="html"}
+
+# Abstract {-}
+
+{{< include _frontmatter-abstract.qmd >}}
+
+# Copyright Notice {-}
+
+```{r}
+#| output: asis
+meta <- yaml::read_yaml(here::here("_quarto.yml"))
+author_name <- meta$book$author
+cat("Produced on", format(Sys.Date(), "%e %B %Y.\n\n"))
+cat("\u00A9", format(Sys.Date(), "%Y"), paste0(author_name, "."), sep = " ")
+```
+
+# Dedication {-}
+
+{{< include _frontmatter-dedication.qmd >}}
+
+# Acknowledgments {-}
+
+{{< include _frontmatter-acknowledgements.qmd >}}
+
+# Grant Information {-}
+
+{{< include _frontmatter-funding.qmd >}}
+
+:::
+
+\clearpage\pagenumbering{arabic}\setcounter{page}{1}
