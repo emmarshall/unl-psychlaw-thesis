@@ -1,6 +1,6 @@
 # The de-identified PDF copy, read only by render-deidentified.sh:
-#     quarto render --profile deidentified --to unl-thesis-pdf
-# An ordinary render never reads this file. See _extensions/unl-thesis/README.md.
+#     quarto render --profile deidentified --to unl-psychlaw-thesis-pdf
+# An ordinary render never reads this file. See _extensions/unl-psychlaw-thesis/README.md.
 # The render stops with a failed check if an entry below matches nothing, so list only what is in your text.
 
 project:

@@ -1,43 +1,117 @@
 # Empirical Studies {#sec-studies}
 
-@tbl-studies summarizes the four studies.
-
-| Study | *N* | Setting | Information learned afterward |
-|:-----------------|----:|:--------------------------|:--------------------------|
-| Pilot Study 1 | 24 | Interviews with swamp residents about unexpected visitors | None |
-| Pilot Study 2 | 48 | Three versions of a royal decree evicting fairy-tale creatures | Whether the decree was enforced |
-| Study 1 | 120 | One royal decree adapted from Pilot Study 2 | None, enforcement, or a royal pardon |
-| Study 2 | 96 | Jurors in a dispute under § 12 of the Duloc Code over a swamp deed | Whether the deed was found, lost, or forged |
-
-: Setting, Sample Size, and Information Varied by Study {#tbl-studies}
-
-*Note.* Placeholder data. All participants were residents of Far Far Away.
-
 ## Study 1
 
-A `##` heading is flush left and bold.
+I examined whether learning the outcome of a Superman scenario changed participants' perceptions of its foreseeability. I also tested whether participants' foresight ratings varied with age.
+
+*Template note.* This example uses a hypothetical participant design to demonstrate APA style. The 11 rows of the `superman` dataset in the `psych350data` R package are treated as participant records: `clark_age` supplies participant age, `rt_critics_score` supplies foresight ratings, and `rt_audience_score` supplies hindsight ratings. These values are not real participant responses.
+
+```{r}
+#| label: superman-analyses
+#| include: false
+
+data(superman, package = "psych350data")
+d <- as.data.frame(superman)
+analysis_data <- data.frame(
+  age = d$clark_age,
+  foresight = d$rt_critics_score,
+  hindsight = d$rt_audience_score
+)
+table_data <- data.frame(
+  "Participant age" = analysis_data$age,
+  "Foresight rating" = analysis_data$foresight,
+  "Hindsight rating" = analysis_data$hindsight,
+  check.names = FALSE
+)
+options(
+  dissAPA.italic_symbols = TRUE,
+  dissAPA.docx_font = "Times New Roman"
+)
+
+desc <- lapply(analysis_data, function(x) {
+  list(
+    n = sum(!is.na(x)),
+    mean = mean(x, na.rm = TRUE),
+    sd = sd(x, na.rm = TRUE),
+    min = min(x, na.rm = TRUE),
+    max = max(x, na.rm = TRUE)
+  )
+})
+
+paired <- analysis_data[complete.cases(analysis_data[c("foresight", "hindsight")]), ]
+rating_diff <- paired$foresight - paired$hindsight
+rating_test <- t.test(paired$foresight, paired$hindsight, paired = TRUE)
+rating_dz <- mean(rating_diff) / sd(rating_diff)
+age_test <- cor.test(
+  analysis_data$age,
+  analysis_data$foresight,
+  use = "complete.obs"
+)
+
+fmt0 <- function(x) sprintf("%.0f", x)
+fmt2 <- function(x) sprintf("%.2f", x)
+apa_p <- function(p) {
+  if (p < .001) "< .001" else paste("=", sub("^0", "", sprintf("%.3f", p)))
+}
+apa_cor <- function(x) sub("^(-?)0\\.", "\\1.", sprintf("%.2f", x))
+```
 
 ### Method
 
-A `###` heading is flush left, bold, and italic.
+#### Participants and Design
 
-#### Participants
+Participants were `r nrow(analysis_data)` hypothetical adults (mean age = `r fmt2(mean(analysis_data$age))`, *SD* = `r fmt2(sd(analysis_data$age))`, range = `r fmt2(min(analysis_data$age))`–`r fmt2(max(analysis_data$age))`). The example dataset contained no information about participants' gender, race, recruitment, or compensation. The study used a within-subjects design with two perspective conditions (foresight and hindsight). Each participant provided both ratings, so no between-subjects random assignment was used.
 
-A `####` heading runs into its paragraph, and the template adds the period.
+#### Measures
 
-##### Materials
+Participants rated the foreseeability of the scenario outcome in foresight and hindsight. Each rating was analyzed separately in the order in which the measures were administered.
 
-A `#####` heading runs in as well, in bold italics.
+##### Perspective Ratings
+
+Participants answered the question, "How foreseeable was the outcome?" on a scale from 0 (not at all foreseeable) to 100 (completely foreseeable). In the foresight condition, participants responded without knowing the outcome. In the hindsight condition, they responded after learning the outcome. Because each condition used a single-item rating, no internal consistency coefficients or composite scores were calculated.
+
+#### Procedure
+
+Participants first read the Superman scenario without any information about its outcome and provided a foresight rating. Next, they learned the outcome and rated its foreseeability again. Finally, they reported their age and were thanked for their participation.
 
 ### Results
 
-Statistics are written from R with inline code, here from R's built-in `mtcars` data.
+#### Preliminary Analyses
+
+The example dataset contained `r nrow(analysis_data)` participant records. Foresight ratings were available for `r desc$foresight$n` participants, hindsight ratings for `r desc$hindsight$n`, and both ratings for `r nrow(paired)`. Missing values were not imputed; each analysis used cases with complete data on the required variables. @tbl-studies presents the descriptive statistics for participant age and the two perspective ratings.
 
 ```{r}
-#| label: example-t-test
-#| include: false
-tt <- t.test(mpg ~ am, data = mtcars)
-apa_p <- function(p) if (p < .001) "< .001" else paste("=", sub("^0", "", sprintf("%.3f", p)))
+#| label: tbl-studies
+#| tbl-cap: "Descriptive Statistics for Participant Age and Perspective Ratings"
+#| echo: false
+#| message: false
+#| warning: false
+
+invisible(capture.output(
+  descriptive_table <- dissAPA::apa_descriptives(
+    table_data,
+    vars = names(table_data)
+  )
+))
+
+dissAPA::apa_render(
+  descriptive_table,
+  note = "Statistics were calculated from the repurposed superman dataset using all available observations for each measure."
+)
 ```
 
-Cars with manual transmissions got more miles per gallon (*M* = `r sprintf("%.2f", tt$estimate[2])`) than cars with automatic transmissions (*M* = `r sprintf("%.2f", tt$estimate[1])`), *t*(`r sprintf("%.2f", tt$parameter)`) = `r sprintf("%.2f", abs(tt$statistic))`, *p* `r apa_p(tt$p.value)`.
+#### Effect of Outcome Knowledge on Foreseeability
+
+For the `r nrow(paired)` participants with both ratings, foresight scores (*M* = `r fmt2(mean(paired$foresight))`, *SD* = `r fmt2(sd(paired$foresight))`) were slightly lower than hindsight scores (*M* = `r fmt2(mean(paired$hindsight))`, *SD* = `r fmt2(sd(paired$hindsight))`). The mean difference was `r fmt2(mean(rating_diff))` points, which was not statistically significant, *t*(`r rating_test$parameter`) = `r fmt2(unname(rating_test$statistic))`, *p* `r apa_p(rating_test$p.value)`, 95% CI [`r fmt2(rating_test$conf.int[1])`, `r fmt2(rating_test$conf.int[2])`], *d*~z~ = `r fmt2(rating_dz)`.
+
+#### Association Between Age and Foresight Ratings
+
+Across the `r sum(complete.cases(analysis_data[c("age", "foresight")]))` participants with foresight ratings, age and foreseeability scores were positively correlated. This association was not statistically significant, *r*(`r age_test$parameter`) = `r apa_cor(age_test$estimate)`, *p* `r apa_p(age_test$p.value)`, 95% CI [`r apa_cor(age_test$conf.int[1])`, `r apa_cor(age_test$conf.int[2])`].
+
+### Discussion
+
+In Study 1, I examined whether outcome knowledge changed participants' perceptions of foreseeability and whether foresight ratings varied with age. I did not find evidence of a hindsight effect or a meaningful association with age in this hypothetical example. These null patterns should not be interpreted as evidence that outcome knowledge has no effect on foreseeability.
+
+The absence of a detectable difference might be explained by the small number of complete paired observations and the use of repurposed archival values. Because the example did not contain real participant responses, it cannot speak to how people would respond to an actual outcome manipulation. The available demographic information was also insufficient to characterize the hypothetical sample beyond age.
+
+Future research should therefore collect genuine participant responses with a larger sample, complete demographic measures, and a validated foreseeability scale. A preregistered outcome manipulation would provide a stronger test of whether hindsight increases perceived foreseeability and would make the example substantively interpretable.

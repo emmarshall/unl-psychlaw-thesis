@@ -8,9 +8,9 @@ Fourteen items rated on a 7-point scale [@sloan83]. The first three are shown.
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Strongly disagree | Disagree | Somewhat disagree | Neither agree nor disagree | Somewhat agree | Agree | Strongly agree |
 
-1. Visitors should knock before entering a swamp.
-2. A talking donkey makes a long journey feel shorter.
-3. Every ogre deserves a quiet place to live.
+1. Was it something that you ate?
+2. Why didn't you just pull some old Ogre stuff on them?
+3. I'm not the one with the problem, ok?
 
 ## Participant Flow {.unnumbered}
 

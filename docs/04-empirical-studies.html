@@ -190,6 +190,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
 <li><a href="#method" id="toc-method" class="nav-link" data-scroll-target="#method">Method</a></li>
   <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
   </ul>
 </li>
   </ul></nav>
@@ -210,67 +211,103 @@ ul.task-list li input[type="checkbox"] {
   
 
 
-</header><p><a href="#tbl-studies" class="quarto-xref">Table&nbsp;<span>4.1</span></a> summarizes the four studies.</p>
-<div id="tbl-studies" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-studies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"><span class="apa-float-label">Table&nbsp;4.1</span><br><span class="apa-float-title">Setting, Sample Size, and Information Varied by Study</span>
+</header><section id="study-1" class="level2"><h2 class="anchored" data-anchor-id="study-1">Study 1</h2>
+<p>I examined whether learning the outcome of a Superman scenario changed participants’ perceptions of its foreseeability. I also tested whether participants’ foresight ratings varied with age.</p>
+<p><em>Template note.</em> This example uses a hypothetical participant design to demonstrate APA style. The 11 rows of the <code>superman</code> dataset in the <code>psych350data</code> R package are treated as participant records: <code>clark_age</code> supplies participant age, <code>rt_critics_score</code> supplies foresight ratings, and <code>rt_audience_score</code> supplies hindsight ratings. These values are not real participant responses.</p>
+<section id="method" class="level3"><h3 class="anchored" data-anchor-id="method">Method</h3>
+<section id="participants-and-design" class="level4"><h4 class="anchored" data-anchor-id="participants-and-design">Participants and Design.</h4>
+<p>Participants were 11 hypothetical adults (mean age = 29.86, <em>SD</em> = 4.96, range = 22.78–37.84). The example dataset contained no information about participants’ gender, race, recruitment, or compensation. The study used a within-subjects design with two perspective conditions (foresight and hindsight). Each participant provided both ratings, so no between-subjects random assignment was used.</p>
+</section><section id="measures" class="level4"><h4 class="anchored" data-anchor-id="measures">Measures.</h4>
+<p>Participants rated the foreseeability of the scenario outcome in foresight and hindsight. Each rating was analyzed separately in the order in which the measures were administered.</p>
+<section id="perspective-ratings" class="level5"><h5 class="anchored" data-anchor-id="perspective-ratings">Perspective Ratings.</h5>
+<p>Participants answered the question, “How foreseeable was the outcome?” on a scale from 0 (not at all foreseeable) to 100 (completely foreseeable). In the foresight condition, participants responded without knowing the outcome. In the hindsight condition, they responded after learning the outcome. Because each condition used a single-item rating, no internal consistency coefficients or composite scores were calculated.</p>
+</section></section><section id="procedure" class="level4"><h4 class="anchored" data-anchor-id="procedure">Procedure.</h4>
+<p>Participants first read the Superman scenario without any information about its outcome and provided a foresight rating. Next, they learned the outcome and rated its foreseeability again. Finally, they reported their age and were thanked for their participation.</p>
+</section></section><section id="results" class="level3"><h3 class="anchored" data-anchor-id="results">Results</h3>
+<section id="preliminary-analyses" class="level4"><h4 class="anchored" data-anchor-id="preliminary-analyses">Preliminary Analyses.</h4>
+<p>The example dataset contained 11 participant records. Foresight ratings were available for 8 participants, hindsight ratings for 9, and both ratings for 8. Missing values were not imputed; each analysis used cases with complete data on the required variables. <a href="#tbl-studies" class="quarto-xref">Table&nbsp;<span>4.1</span></a> presents the descriptive statistics for participant age and the two perspective ratings.</p>
+<div class="cell">
+<div id="tbl-studies" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-studies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca"><span class="apa-float-label">Table&nbsp;4.1</span><br><span class="apa-float-title">Descriptive Statistics for Participant Age and Perspective Ratings</span>
 </figcaption><div aria-describedby="tbl-studies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 23%">
-<col style="width: 6%">
-<col style="width: 35%">
-<col style="width: 35%">
-</colgroup>
-<thead><tr class="header">
-<th style="text-align: left;">Study</th>
-<th style="text-align: right;"><em>N</em></th>
-<th style="text-align: left;">Setting</th>
-<th style="text-align: left;">Information learned afterward</th>
-</tr></thead>
+<div class="cell-output-display">
+<script src="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.js"></script><script>
+      // Create table-specific functions using external factory
+      const tableFns_hevja76sgaep2cqqoyw3 = TinyTable.createTableFunctions("tinytable_hevja76sgaep2cqqoyw3");
+      // tinytable span after
+      window.addEventListener('load', function () {
+          var cellsToStyle = [
+            // tinytable style arrays after
+          { positions: [ { i: '3', j: 2 }, { i: '3', j: 3 }, { i: '3', j: 4 } ], css_id: 'tinytable_css_y4ne5t71p7n8cyzmy9oq',}, 
+          { positions: [ { i: '1', j: 2 }, { i: '2', j: 2 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '1', j: 4 }, { i: '2', j: 4 } ], css_id: 'tinytable_css_tliiojqu3u7dwd5kxhf2',}, 
+          { positions: [ { i: '0', j: 2 }, { i: '0', j: 3 }, { i: '0', j: 4 } ], css_id: 'tinytable_css_b0y3bwunw6wpl42on2vl',}, 
+          { positions: [ { i: '3', j: 1 } ], css_id: 'tinytable_css_ajhf37tuo9h5ob7w5urk',}, 
+          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 } ], css_id: 'tinytable_css_scvb785t71uwekznh560',}, 
+          { positions: [ { i: '0', j: 1 } ], css_id: 'tinytable_css_zqigeg6gj2t3tt6mkw5x',}, 
+          ];
+
+          // Loop over the arrays to style the cells
+          cellsToStyle.forEach(function (group) {
+              group.positions.forEach(function (cell) {
+                  tableFns_hevja76sgaep2cqqoyw3.styleCell(cell.i, cell.j, group.css_id);
+              });
+          });
+      });
+    </script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
+<style>
+    /* tinytable css entries after */
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_y4ne5t71p7n8cyzmy9oq, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_y4ne5t71p7n8cyzmy9oq {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: black; --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.1em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center; font-size: 0.9em }
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_tliiojqu3u7dwd5kxhf2, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_tliiojqu3u7dwd5kxhf2 { text-align: center; font-size: 0.9em }
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_b0y3bwunw6wpl42on2vl, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_b0y3bwunw6wpl42on2vl {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: black; --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.1em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; font-weight: bold; text-align: center; font-size: 0.9em }
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_ajhf37tuo9h5ob7w5urk, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_ajhf37tuo9h5ob7w5urk {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: black; --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.1em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left; font-size: 0.9em }
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_scvb785t71uwekznh560, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_scvb785t71uwekznh560 { text-align: left; font-size: 0.9em }
+    #tinytable_hevja76sgaep2cqqoyw3 td.tinytable_css_zqigeg6gj2t3tt6mkw5x, #tinytable_hevja76sgaep2cqqoyw3 th.tinytable_css_zqigeg6gj2t3tt6mkw5x {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: black; --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.1em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; font-weight: bold; text-align: left; font-size: 0.9em }
+    </style>
+<div class="container">
+      <table class="tinytable" id="tinytable_hevja76sgaep2cqqoyw3" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+<thead><tr>
+<th scope="col" data-row="0" data-col="1">Variable</th>
+                <th scope="col" data-row="0" data-col="2"><em>M</em></th>
+                <th scope="col" data-row="0" data-col="3"><em>SD</em></th>
+                <th scope="col" data-row="0" data-col="4"><em>N</em></th>
+              </tr></thead>
+<tfoot><tr><td colspan="4">Note. Statistics were calculated from the repurposed superman dataset using all available observations for each measure.</td></tr></tfoot>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;">Pilot Study 1</td>
-<td style="text-align: right;">24</td>
-<td style="text-align: left;">Interviews with swamp residents about unexpected visitors</td>
-<td style="text-align: left;">None</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Pilot Study 2</td>
-<td style="text-align: right;">48</td>
-<td style="text-align: left;">Three versions of a royal decree evicting fairy-tale creatures</td>
-<td style="text-align: left;">Whether the decree was enforced</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Study 1</td>
-<td style="text-align: right;">120</td>
-<td style="text-align: left;">One royal decree adapted from Pilot Study 2</td>
-<td style="text-align: left;">None, enforcement, or a royal pardon</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Study 2</td>
-<td style="text-align: right;">96</td>
-<td style="text-align: left;">Jurors in a dispute under §&nbsp;12 of the Duloc Code over a swamp deed</td>
-<td style="text-align: left;">Whether the deed was found, lost, or forged</td>
-</tr>
+<tr>
+<td data-row="1" data-col="1">Participant age</td>
+                  <td data-row="1" data-col="2">29.86</td>
+                  <td data-row="1" data-col="3">4.96</td>
+                  <td data-row="1" data-col="4">11</td>
+                </tr>
+<tr>
+<td data-row="2" data-col="1">Foresight rating</td>
+                  <td data-row="2" data-col="2">79.38</td>
+                  <td data-row="2" data-col="3">10.53</td>
+                  <td data-row="2" data-col="4">8</td>
+                </tr>
+<tr>
+<td data-row="3" data-col="1">Hindsight rating</td>
+                  <td data-row="3" data-col="2">80.22</td>
+                  <td data-row="3" data-col="3">9.86</td>
+                  <td data-row="3" data-col="4">9</td>
+                </tr>
 </tbody>
 </table>
 </div>
+<!-- hack to avoid NA insertion in last line -->
+</div>
+</div>
 </figure>
 </div>
-<div class="apa-note">
-<p><em>Note.</em> Placeholder data. All participants were residents of Far Far Away.</p>
 </div>
-<section id="study-1" class="level2"><h2 class="anchored" data-anchor-id="study-1">Study 1</h2>
-<p>A <code>##</code> heading is flush left and bold.</p>
-<section id="method" class="level3"><h3 class="anchored" data-anchor-id="method">Method</h3>
-<p>A <code>###</code> heading is flush left, bold, and italic.</p>
-<section id="participants" class="level4"><h4 class="anchored" data-anchor-id="participants">Participants.</h4>
-<p>A <code>####</code> heading runs into its paragraph, and the template adds the period.</p>
-<section id="materials" class="level5"><h5 class="anchored" data-anchor-id="materials">Materials.</h5>
-<p>A <code>#####</code> heading runs in as well, in bold italics.</p>
-</section></section></section><section id="results" class="level3"><h3 class="anchored" data-anchor-id="results">Results</h3>
-<p>Statistics are written from R with inline code, here from R’s built-in <code>mtcars</code> data.</p>
-<p>Cars with manual transmissions got more miles per gallon (<em>M</em> = 24.39) than cars with automatic transmissions (<em>M</em> = 17.15), <em>t</em>(18.33) = 3.77, <em>p</em> = .001.</p>
+</section><section id="effect-of-outcome-knowledge-on-foreseeability" class="level4"><h4 class="anchored" data-anchor-id="effect-of-outcome-knowledge-on-foreseeability">Effect of Outcome Knowledge on Foreseeability.</h4>
+<p>For the 8 participants with both ratings, foresight scores (<em>M</em> = 79.38, <em>SD</em> = 10.53) were slightly lower than hindsight scores (<em>M</em> = 80.38, <em>SD</em> = 10.53). The mean difference was -1.00 points, which was not statistically significant, <em>t</em>(7) = -0.30, <em>p</em> = .771, 95% CI [-8.83, 6.83], <em>d</em><sub>z</sub> = -0.11.</p>
+</section><section id="association-between-age-and-foresight-ratings" class="level4"><h4 class="anchored" data-anchor-id="association-between-age-and-foresight-ratings">Association Between Age and Foresight Ratings.</h4>
+<p>Across the 8 participants with foresight ratings, age and foreseeability scores were positively correlated. This association was not statistically significant, <em>r</em>(6) = .13, <em>p</em> = .762, 95% CI [-.63, .76].</p>
+</section></section><section id="discussion" class="level3"><h3 class="anchored" data-anchor-id="discussion">Discussion</h3>
+<p>In Study 1, I examined whether outcome knowledge changed participants’ perceptions of foreseeability and whether foresight ratings varied with age. I did not find evidence of a hindsight effect or a meaningful association with age in this hypothetical example. These null patterns should not be interpreted as evidence that outcome knowledge has no effect on foreseeability.</p>
+<p>The absence of a detectable difference might be explained by the small number of complete paired observations and the use of repurposed archival values. Because the example did not contain real participant responses, it cannot speak to how people would respond to an actual outcome manipulation. The available demographic information was also insufficient to characterize the hypothetical sample beyond age.</p>
+<p>Future research should therefore collect genuine participant responses with a larger sample, complete demographic measures, and a validated foreseeability scale. A preregistered outcome manipulation would provide a stronger test of whether hindsight increases perceived foreseeability and would make the example substantively interpretable.</p>
 
 
 </section></section></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
@@ -685,7 +722,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 </div> <!-- /content -->
 <script>
-// unl-downloads.html (unl-thesis extension; 2026-10-15). HTML only.
+// unl-downloads.html (unl-psychlaw-thesis extension; 2026-10-15). HTML only.
 // The title page lists the book's PDF and Word versions beside its author and
 // date: a "Downloads" entry is added to the title block's listing, with the same
 // links as the side menu's download button (book: downloads: [pdf, docx] in
@@ -728,7 +765,7 @@ document.addEventListener("DOMContentLoaded", function () {
   meta.appendChild(item);
 });
 </script><script>
-// unl-appendix-xrefs.html (unl-thesis extension). HTML only.
+// unl-appendix-xrefs.html (unl-psychlaw-thesis extension). HTML only.
 // Links to appendix figures (labels starting with fig-app) read "Figure A1" rather than "Figure A.1",
 // matching their captions. Quarto fills in these link texts after the Lua filters run.
 document.addEventListener("DOMContentLoaded", function () {

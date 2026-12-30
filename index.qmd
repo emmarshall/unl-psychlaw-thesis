@@ -328,10 +328,10 @@ A personal or lab website.
 ::: {.cover-repro}
 
 ::: {.cover-badges}
-[[Built with]{.badge-label}[Quarto]{.badge-value}](https://quarto.org/){.cover-badge} [[Template]{.badge-label}[unl-thesis]{.badge-value}](https://github.com/emmarshall/unl-thesis){.cover-badge} [[Based on]{.badge-label}[apaquarto]{.badge-value}](https://github.com/wjschne/apaquarto){.cover-badge}
+[[Built with]{.badge-label}[Quarto]{.badge-value}](https://quarto.org/){.cover-badge} [[Template]{.badge-label}[unl-psychlaw-thesis]{.badge-value}](https://github.com/emmarshall/unl-psychlaw-thesis){.cover-badge} [[Based on]{.badge-label}[apaquarto]{.badge-value}](https://github.com/wjschne/apaquarto){.cover-badge}
 :::
 
-The website, PDF, and Word versions are rendered from the same Quarto source with the unl-thesis template.
+The website, PDF, and Word versions are rendered from the same Quarto source with the unl-psychlaw-thesis template.
 
 ```{r}
 #| label: cover-session-info

@@ -1,6 +1,6 @@
-# unl-thesis
+# unl-psychlaw-thesis
 
-`unl-thesis` is a Quarto book format for a University of Nebraska–Lincoln thesis or dissertation in APA 7th edition style. It produces matching HTML, PDF, and Word output and handles the UNL title page and front matter, page numbering, margins, landscape pages, APA captions, Notes, headings, table and figure numbering, and legal citations (through `apa-law.csl`).
+`unl-psychlaw-thesis` is a Quarto book format for a University of Nebraska–Lincoln thesis or dissertation in APA 7th edition style. It produces matching HTML, PDF, and Word output and handles the UNL title page and front matter, page numbering, margins, landscape pages, APA captions, Notes, headings, table and figure numbering, and legal citations (through `apa-law.csl`).
 
 ## Setup
 
@@ -22,9 +22,9 @@ advisor: "Your Advisor"
 defense-date: "May, 2027"
 
 format:
-  unl-thesis-html: default
-  unl-thesis-pdf: default
-  unl-thesis-docx: default
+  unl-psychlaw-thesis-html: default
+  unl-psychlaw-thesis-pdf: default
+  unl-psychlaw-thesis-docx: default
 ```
 
 The title page uses `title`, `author`, `document-type`, `degreetype`, `major`, `specialization`, `advisor`, and `defense-date`; the abstract heading also uses `degree-abbreviation`.
@@ -33,7 +33,7 @@ The title page uses `title`, `author`, `document-type`, `degreetype`, `major`, `
 
 Render with `bash render-all.sh` from the project folder rather than a bare `quarto render`. The script removes Zotero's local `file` paths from `references.bib`, renders each format separately, and finishes the Word file with two steps that Lua filters cannot perform (`fix-docx-headings.R`, then `unl-docx-finish.lua`). It then writes `docs/Thesis.pdf`, `.docx`, and `SHA256.txt` (set `RELEASE_NAME` to change the name) beside the HTML.
 
-Next, `bash finalize-word.sh` opens a copy of the Word file in Microsoft Word, which fills in the table of contents and the lists of tables and figures. The finished Word file and Word's PDF of it are saved in `docs/word-release/`. The first run asks for two macOS permissions: allow the terminal to control Microsoft Word, and when Word asks for file access, grant the whole project folder so that it is not asked again.
+Next, `bash finalize-word.sh` opens a copy of the Word file in Microsoft Word, which fills in the table of contents and the lists of tables and figures. To run this step automatically after rendering, use `FINALIZE_WORD=1 bash render-all.sh`. The finished Word file and Word's PDF of it are saved in `docs/word-release/`; repeat runs replace those generated files. The first run asks for two macOS permissions: allow the terminal to control Microsoft Word, and when Word asks for file access, grant the whole project folder so that it is not asked again.
 
 Rendering requires Quarto (tested with 1.8.26 and 1.10.18), R with the `xml2` and `stringr` packages, `perl`, and XeLaTeX. `finalize-word.sh` also requires Microsoft Word on a Mac.
 
@@ -79,7 +79,7 @@ The log lists what the mask did, with the number of blocks and words taken out o
 
 ## Landscape tables and figures
 
-The `unl-thesis-pdf` and `unl-thesis-docx` formats turn a table or figure to landscape when you wrap it, with its caption and note, in a `.landscape` div. Content outside the wrapper stays portrait.
+The `unl-psychlaw-thesis-pdf` and `unl-psychlaw-thesis-docx` formats turn a table or figure to landscape when you wrap it, with its caption and note, in a `.landscape` div. Content outside the wrapper stays portrait.
 
 ```markdown
 ::: {.landscape}

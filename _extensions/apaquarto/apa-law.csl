@@ -6,7 +6,7 @@
     <id>http://www.zotero.org/styles/apa-law</id>
     <link href="http://www.zotero.org/styles/apa-law" rel="self"/>
     <link href="http://www.zotero.org/styles/apa" rel="template"/>
-    <summary>APA 7th edition (Zotero's apa.csl of 2025-01-22) with four changes for legal sources: the court prints from Zotero's Court field, a docket number is always "No.", the number of a court filing or report is always "No.", and court-case URLs are omitted. See _extensions/unl-thesis/README.md.</summary>
+    <summary>APA 7th edition (Zotero's apa.csl of 2025-01-22) with four changes for legal sources: the court prints from Zotero's Court field, a docket number is always "No.", the number of a court filing or report is always "No.", and court-case URLs are omitted. See _extensions/unl-psychlaw-thesis/README.md.</summary>
     <link href="http://www.zotero.org/styles/apa-6th-edition" rel="template"/>
     <link href="https://apastyle.apa.org/style-grammar-guidelines/references/examples" rel="documentation"/>
     <author>

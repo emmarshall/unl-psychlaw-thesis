@@ -31,6 +31,6 @@ defense-date: "May, 2027"
 affiliation: "Department of Psychology"
 
 format:
-  unl-thesis-html: default
-  unl-thesis-pdf: default
-  unl-thesis-docx: default
+  unl-psychlaw-thesis-html: default
+  unl-psychlaw-thesis-pdf: default
+  unl-psychlaw-thesis-docx: default

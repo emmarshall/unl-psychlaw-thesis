@@ -1,5 +1,11 @@
 # Introduction {#sec-intro}
 
-Long before the royal surveyors of Duloc added it to their maps [-@Dobbs22], the swamp belonged to an ogre who wanted nothing more than mud, quiet, and a good bath. Today 13 kingdoms post signs warning fairy-tale creatures to keep out [@abortionmap26; @Interactive25].^[A footnote. Footnotes appear at the bottom of the page in the PDF and Word versions and at the end of the page on the website.]
+Shrek?! But do you know, what I like about you, Shrek? You've got that kind of: "I don't care what nobody thinks of me" thing [-@Dobbs22]. This horrible ugly beast. Yeah, well, it does. The one, who kills the Ogre, will be named champion. I am outside. Maybe even love you. Guards, guards. We wear our fear right out there on our sleeves. The wedding! We'll never make it in time! Never fear! For where there is a will, there is a way. Before sunset [@abortionmap26; @Interactive25].^[A footnote. Footnotes appear at the bottom of the page in the PDF and Word versions and at the end of the page on the website.]
+
+Parfait is maybe the most delicious thing on the whole damn planet. You know you're quite a decorator. I won't tell him. Ok. Why not? I have helmet hair. Just look at that sunset. Who could ever love a piece so hideous and ugly? Princess and ugly don't go together. Who? Everyone, ok? Oh, now we're getting somewhere. Let's say that a woman 'digged' you, but you don't really like her, that way. Well...
+
+Amazing, you're wonderful. Oh. That's why I can't stay here with Shrek, but only chance to live happily ever after is to marry my true love. No, no. Shrek's going to die. I'm here until Thursday. Oh, a, that was really scary. There's something about her that you don't know. Well, maybe you shouldn't judge people before you get to know them. Turn your head and cough!.
+
+Of course! Really? No. Because there's nothing wrong with being afraid. Look at my eye twitching. Huh, thank you! A, what are you do... Here I go. Why didn't you just pull some old Ogre stuff on them? Throttle him, lay siege to his fortress, grind his bones to make your bread. There is the camera, the cake, the band, the guests... You didn't slay the dragon? It's not my job to do this. You wouldn't turn me in. No! I mean I...
 
 Each sample chapter shows part of the template: a block quote and legal citations in @sec-legal, a figure in @sec-psych, a table, headings, and statistics in @sec-studies, a seriated list in @sec-discussion, and an appendix figure in @sec-appA. Replace these files with your own chapters and list them in `_quarto.yml`.

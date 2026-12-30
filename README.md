@@ -1,4 +1,4 @@
-# unl-thesis
+# unl-psychlaw-thesis
 
 A Quarto book template for a dissertation in the [Law-Psychology Program](https://lawpsychology.unl.edu/) at the University of Nebraska–Lincoln, which requires both APA 7th edition style and Bluebook citation of legal authorities. It works for any UNL thesis or dissertation in APA style. One set of Quarto files renders to three matching versions:
 
@@ -10,12 +10,12 @@ It also renders a de-identified PDF for masked review. Court cases, statutes, an
 
 The template was built for Emma W. Marshall's dissertation, *What to Suspect When They're Expecting* (University of Nebraska–Lincoln, 2026). The sample chapters use placeholder text generated with [Shreksum](https://shreksum.vercel.app/), but their citations and references are real, so you can see how each kind of source is formatted.
 
-**See the example:** [emmarshall.github.io/unl-thesis](https://emmarshall.github.io/unl-thesis/) shows the sample project rendered with this template, with the PDF and Word versions linked in the sidebar.
+**See the example:** [emmarshall.github.io/unl-psychlaw-thesis](https://emmarshall.github.io/unl-psychlaw-thesis/) shows the sample project rendered with this template, with the PDF and Word versions linked in the sidebar.
 
 ## Quick start
 
 ```bash
-quarto use template emmarshall/unl-thesis
+quarto use template emmarshall/unl-psychlaw-thesis
 ```
 
 Quarto asks for a folder name and copies the template into it. Then:
@@ -29,19 +29,20 @@ Quarto asks for a folder name and copies the template into it. Then:
 ## Requirements
 
 - [Quarto](https://quarto.org) 1.8 or later (tested with 1.8.26 and 1.10.18)
-- R with the packages `knitr`, `rmarkdown`, `yaml`, `here`, `stringr`, and `xml2`
+- R with the packages `knitr`, `rmarkdown`, `yaml`, `here`, `stringr`, `xml2`, `psych350data`, and `dissAPA`
 - A LaTeX distribution with XeLaTeX, such as [TinyTeX](https://yihui.org/tinytex/) (`quarto install tinytex`), and the XCharter and Fira Sans fonts used in the PDF (`tlmgr install xcharter fira`)
 - `perl` (included with macOS and Linux)
-- Microsoft Word on a Mac, only for `finalize-word.sh`
+- Microsoft Word on a Mac, only for `finalize-word.sh` or `FINALIZE_WORD=1 bash render-all.sh`
 
 ## Rendering
 
 | Command | What it makes |
 |:---|:---|
 | `bash render-all.sh` | The website, PDF, and Word versions in `docs/`, plus release copies (`docs/Thesis.pdf`, `docs/Thesis.docx`, and `docs/SHA256.txt`). Set `RELEASE_NAME` to change the file names, for example `RELEASE_NAME=Smith_Dissertation bash render-all.sh`. |
-| `bash finalize-word.sh` | Opens the Word file in Word to fill in the table of contents and the lists of tables and figures, and saves the result and Word's PDF of it in `docs/word-release/`. |
+| `FINALIZE_WORD=1 bash render-all.sh` | Everything above, then opens Microsoft Word to populate the table of contents and lists of tables and figures. Saves the finished Word file and Word's PDF in `docs/word-release/`; repeat runs replace those generated files. |
+| `bash finalize-word.sh` | Runs only the Word-finalization step on the current release file. Use `FORCE=1 bash finalize-word.sh` to replace previously generated files in `docs/word-release/`. |
 | `bash render-deidentified.sh` | A PDF with the author, advisor, and institution removed, in `_deidentified/`. Set what it removes in `_quarto-deidentified.yml`. |
-| `quarto render --to unl-thesis-html --no-clean` | The website only, leaving the PDF and Word files in `docs/` in place. |
+| `quarto render --to unl-psychlaw-thesis-html --no-clean` | The website only, leaving the PDF and Word files in `docs/` in place. |
 | `quarto preview` | A live preview of the website while you write. |
 
 Use `render-all.sh` rather than a bare `quarto render`: it renders each format separately and finishes the Word file with two steps that Quarto's filters cannot do.
@@ -61,8 +62,8 @@ To publish the website with GitHub Pages, push the project to GitHub and set Pag
 | `references.bib` | The sample bibliography. |
 | `apa-law.csl` | The APA citation style with legal references. Keep it identical to `_extensions/apaquarto/apa-law.csl`. |
 | `figures/` | Images for the sample chapters. |
-| `_extensions/unl-thesis/` | The format. Its [README](_extensions/unl-thesis/README.md) covers every option, landscape tables and figures, the de-identified copy, and a cheat sheet for entering legal sources in Zotero. |
-| `_extensions/apaquarto/` | The [apaquarto](https://github.com/wjschne/apaquarto) extension, which `unl-thesis` uses for citations. |
+| `_extensions/unl-psychlaw-thesis/` | The format. Its [README](_extensions/unl-psychlaw-thesis/README.md) covers every option, landscape tables and figures, the de-identified copy, and a cheat sheet for entering legal sources in Zotero. |
+| `_extensions/apaquarto/` | The [apaquarto](https://github.com/wjschne/apaquarto) extension, which `unl-psychlaw-thesis` uses for citations. |
 
 ## Writing
 

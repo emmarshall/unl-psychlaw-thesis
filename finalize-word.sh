@@ -1,6 +1,7 @@
 #!/bin/bash
 # finalize-word.sh: Word fills in the contents and lists in docs/Thesis.docx and exports its PDF, into docs/word-release/.
 # usage: bash finalize-word.sh [OUT_DIR]   (close other Word documents first; needs Microsoft Word)
+# Set FORCE=1 to replace previously generated files in OUT_DIR.
 
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -17,7 +18,14 @@ mkdir -p "$out"
 name=$(basename "$src")
 pdf="$out/${name%.docx}-Word.pdf"
 for f in "$out/$name" "$pdf" "$out/release.docx" "$out/work-copy.docx"; do
-  [ ! -e "$f" ] || { echo "STOP: $f exists; move it away first"; exit 1; }
+  if [ -e "$f" ]; then
+    if [ "${FORCE:-0}" = "1" ]; then
+      rm -f "$f"
+    else
+      echo "STOP: $f exists; move it away first or set FORCE=1 to replace generated files"
+      exit 1
+    fi
+  fi
 done
 cp "$src" "$out/work-copy.docx"
 echo "Word now works on its own for about 2 minutes. Do not click in Word until this prints Done."

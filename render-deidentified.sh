@@ -1,7 +1,7 @@
 #!/bin/bash
 # render-deidentified.sh: renders the de-identified PDF, and only that, into _deidentified/.
 # It names the "deidentified" profile (_quarto-deidentified.yml), which sets `mask: true` for the
-# unl-thesis extension. docs/ and the ordinary render (render-all.sh) are not touched.
+# unl-psychlaw-thesis extension. docs/ and the ordinary render (render-all.sh) are not touched.
 # usage: bash render-deidentified.sh
 # After the render it checks the finished PDF (names, the text the mask removed, the PDF properties).
 # If every check passes the copy is _deidentified/Thesis_deidentified.pdf; if one fails the file is
@@ -18,7 +18,7 @@ LOG="book_render_deidentified.log"
 stop() { echo "STOP: $*" >&2; exit 1; }
 command -v quarto >/dev/null 2>&1 || stop "quarto is not on the PATH."
 [ -f "_quarto-$PROFILE.yml" ] || stop "_quarto-$PROFILE.yml is missing."
-[ -f "_extensions/unl-thesis/unl-mask.lua" ] || stop "_extensions/unl-thesis/unl-mask.lua is missing."
+[ -f "_extensions/unl-psychlaw-thesis/unl-mask.lua" ] || stop "_extensions/unl-psychlaw-thesis/unl-mask.lua is missing."
 grep -q '^mask:[[:space:]]*true' "_quarto-$PROFILE.yml" || stop "_quarto-$PROFILE.yml does not set mask: true."
 grep -q "output-dir:[[:space:]]*$OUTDIR" "_quarto-$PROFILE.yml" || stop "_quarto-$PROFILE.yml does not set output-dir: $OUTDIR."
 
@@ -43,7 +43,7 @@ rm -f "$OUTDIR/$NAME.pdf" "$OUTDIR/${NAME}_FAILED-CHECKS.pdf" "$OUTDIR/render.lo
 
 echo "=== Rendering the de-identified PDF (profile: $PROFILE) ==="
 set +e
-quarto render --profile "$PROFILE" --to unl-thesis-pdf 2>&1 | tee "$LOG"
+quarto render --profile "$PROFILE" --to unl-psychlaw-thesis-pdf 2>&1 | tee "$LOG"
 RC=${PIPESTATUS[0]}
 set -e
 [ "$RC" -eq 0 ] || stop "quarto render failed (exit $RC). The log is $LOG."
