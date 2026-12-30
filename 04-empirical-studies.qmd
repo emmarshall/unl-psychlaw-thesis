@@ -2,16 +2,16 @@
 
 @tbl-studies summarizes the four studies.
 
-| Study | *N* | Setting | Information learned after the police acted |
+| Study | *N* | Setting | Information learned afterward |
 |:-----------------|----:|:--------------------------|:--------------------------|
-| Pilot Study 1 | 81 | Narratives about four abortion-related crimes; card sort of 20 pregnancy-related scenarios | None |
-| Pilot Study 2 | 309 | Three search warrant affidavits informed by the Pilot Study 1 narratives | Self-managed abortion evidence or unrelated financial-crime evidence |
-| Study 1 | 398 | One search warrant affidavit adapted from Pilot Study 2 | None, self-managed abortion evidence, or unrelated financial-crime evidence |
-| Study 2 | 320 | Juror in a § 1983 false-arrest suit after a pregnancy loss | No cause determined, a self-managed abortion, or a non-criminal miscarriage |
+| Pilot Study 1 | 24 | Interviews with swamp residents about unexpected visitors | None |
+| Pilot Study 2 | 48 | Three versions of a royal decree evicting fairy-tale creatures | Whether the decree was enforced |
+| Study 1 | 120 | One royal decree adapted from Pilot Study 2 | None, enforcement, or a royal pardon |
+| Study 2 | 96 | Jurors in a dispute under § 12 of the Duloc Code over a swamp deed | Whether the deed was found, lost, or forged |
 
 : Setting, Sample Size, and Information Varied by Study {#tbl-studies}
 
-*Note.* All participants were U.S. adults recruited through Prolific. Each study was preregistered on the Open Science Framework.
+*Note.* Placeholder data. All participants were residents of Far Far Away.
 
 ## Study 1
 

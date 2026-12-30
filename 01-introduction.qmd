@@ -1,5 +1,5 @@
 # Introduction {#sec-intro}
 
-When the Supreme Court eliminated the federal constitutional right to legal abortion access in *Dobbs v. Jackson Women's Health Organization* [-@Dobbs22], the ability of state governments to regulate and criminalize pregnancy outcomes expanded overnight. Today 13 states enforce near-total abortion bans [@abortionmap26; @Interactive25].^[A footnote. Footnotes appear at the bottom of the page in the PDF and Word versions and at the end of the page on the website.]
+Long before the royal surveyors of Duloc added it to their maps [-@Dobbs22], the swamp belonged to an ogre who wanted nothing more than mud, quiet, and a good bath. Today 13 kingdoms post signs warning fairy-tale creatures to keep out [@abortionmap26; @Interactive25].^[A footnote. Footnotes appear at the bottom of the page in the PDF and Word versions and at the end of the page on the website.]
 
 Each sample chapter shows part of the template: a block quote and legal citations in @sec-legal, a figure in @sec-psych, a table, headings, and statistics in @sec-studies, a seriated list in @sec-discussion, and an appendix figure in @sec-appA. Replace these files with your own chapters and list them in `_quarto.yml`.

@@ -8,7 +8,7 @@ A Quarto book template for a dissertation in the [Law-Psychology Program](https:
 
 It also renders a de-identified PDF for masked review. Court cases, statutes, and constitutional provisions are formatted from ordinary Zotero entries in Bluebook form, as APA 7 directs for legal references, by `apa-law.csl`.
 
-The template was built for Emma W. Marshall's dissertation, *What to Suspect When They're Expecting* (University of Nebraska–Lincoln, 2026), and the sample chapters are short excerpts from it.
+The template was built for Emma W. Marshall's dissertation, *What to Suspect When They're Expecting* (University of Nebraska–Lincoln, 2026). The sample chapters use Shrek-themed placeholder text and figures, but their citations and references are real, so you can see how each kind of source is formatted.
 
 **See the example:** [emmarshall.github.io/unl-thesis](https://emmarshall.github.io/unl-thesis/) shows the sample project rendered with this template, with the PDF and Word versions linked in the sidebar.
 

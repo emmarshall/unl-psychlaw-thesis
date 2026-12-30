@@ -14,7 +14,7 @@
     "href": "01-introduction.html",
     "title": "1  Introduction",
     "section": "",
-    "text": "When the Supreme Court eliminated the federal constitutional right to legal abortion access in Dobbs v. Jackson Women’s Health Organization (2022), the ability of state governments to regulate and criminalize pregnancy outcomes expanded overnight. Today 13 states enforce near-total abortion bans (Center for Reproductive Rights, 2026; Guttmacher Institute, 2026).1\nEach sample chapter shows part of the template: a block quote and legal citations in Chapter 2, a figure in Chapter 3, a table, headings, and statistics in Chapter 4, a seriated list in Chapter 5, and an appendix figure in Appendix A. Replace these files with your own chapters and list them in _quarto.yml.",
+    "text": "Long before the royal surveyors of Duloc added it to their maps (2022), the swamp belonged to an ogre who wanted nothing more than mud, quiet, and a good bath. Today 13 kingdoms post signs warning fairy-tale creatures to keep out (Center for Reproductive Rights, 2026; Guttmacher Institute, 2026).1\nEach sample chapter shows part of the template: a block quote and legal citations in Chapter 2, a figure in Chapter 3, a table, headings, and statistics in Chapter 4, a seriated list in Chapter 5, and an appendix figure in Appendix A. Replace these files with your own chapters and list them in _quarto.yml.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
     ]
@@ -34,7 +34,7 @@
     "href": "02-legal-background.html",
     "title": "2  Legal Background",
     "section": "",
-    "text": "The Fourth Amendment to the U.S. Constitution reads:\n\nThe right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized. (U.S. Const. amend. IV)\n\nThe central meaning of the Fourth Amendment according to the Supreme Court is reasonableness (Riley v. California, 2014). The Amendment’s primary function is to “safeguard the privacy and security of individuals against arbitrary invasions by governmental officials” (Camara v. Municipal Court, 1967, p. 528; Carpenter v. United States, 2018, p. 303; see also Silverman v. United States, 1961, p. 511).\n\n\n\n\nCamara v. Municipal Court, 387 U.S. 523 (1967).\n\n\nCarpenter v. United States, 585 U.S. 296 (2018).\n\n\nRiley v. California, 573 U.S. 373 (2014).\n\n\nSilverman v. United States, 365 U.S. 505 (1961).\n\n\nU.S. Const. amend. IV.",
+    "text": "When Lord Farquaad’s knights arrived to clear the swamp, the ogre pointed them to the Fourth Amendment, which reads:\n\nThe right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized. (U.S. Const. amend. IV)\n\nWhether searching a swamp, an onion cellar, or a talking donkey is reasonable is a question the courts keep returning to (Riley v. California, 2014). Every resident of the swamp, the ogre argued, deserves protection “against arbitrary invasions by governmental officials” (Camara v. Municipal Court, 1967, p. 528; Carpenter v. United States, 2018, p. 303; see also Silverman v. United States, 1961, p. 511).\n\n\n\n\nCamara v. Municipal Court, 387 U.S. 523 (1967).\n\n\nCarpenter v. United States, 585 U.S. 296 (2018).\n\n\nRiley v. California, 573 U.S. 373 (2014).\n\n\nSilverman v. United States, 365 U.S. 505 (1961).\n\n\nU.S. Const. amend. IV.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Legal Background</span>"
     ]
@@ -44,7 +44,7 @@
     "href": "03-psychology-background.html",
     "title": "3  Psychological Background",
     "section": "",
-    "text": "The hindsight bias refers to the tendency for individuals with outcome knowledge to claim that they would have estimated a probability of occurrence for the reported outcome that is higher than they would have estimated in foresight, without the outcome information (Hawkins & Hastie, 1990; Roese & Vohs, 2012, pp. 411–412). In an early empirical demonstration of the bias, Fischhoff (1975) provided individuals with a short story that had four possible outcomes. Roese and Vohs (2012) identified a hierarchical organization of its components (pp. 412–413; see Figure 3.1).\n\n\n\nFigure 3.1\nA Model of Hindsight Bias\n\n\n\n\nNote. The model shows the inputs, levels of hindsight bias, and consequences. Adapted from Roese and Vohs (2012).\n\n\n\n\n\n\n\n\nFischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299. https://doi.org/10.1037/0096-1523.1.3.288\n\n\nHawkins, S. A., & Hastie, R. (1990). Hindsight: Biased judgments of past events after the outcomes are known. Psychological Bulletin, 107(3), 311–327. https://doi.org/10.1037/0033-2909.107.3.311\n\n\nRoese, N. J., & Vohs, K. D. (2012). Hindsight bias. Perspectives on Psychological Science, 7(5), 411–426. https://doi.org/10.1177/1745691612454303",
+    "text": "Once the dragon had been calmed, everyone in Far Far Away claimed to have seen the ending coming all along (Hawkins & Hastie, 1990; Roese & Vohs, 2012, pp. 411–412). In an early account, Fischhoff (1975) described a donkey who insisted he had predicted every turn of the journey. Roese and Vohs (2012) sorted such claims into layers, one inside the next (pp. 412–413; see Figure 3.1).\n\n\n\nFigure 3.1\nA Model of Swamp Disruption\n\n\n\n\nNote. A placeholder figure. Replace it with your own.\n\n\n\n\n\n\n\n\nFischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299. https://doi.org/10.1037/0096-1523.1.3.288\n\n\nHawkins, S. A., & Hastie, R. (1990). Hindsight: Biased judgments of past events after the outcomes are known. Psychological Bulletin, 107(3), 311–327. https://doi.org/10.1037/0033-2909.107.3.311\n\n\nRoese, N. J., & Vohs, K. D. (2012). Hindsight bias. Perspectives on Psychological Science, 7(5), 411–426. https://doi.org/10.1177/1745691612454303",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Psychological Background</span>"
     ]
@@ -74,7 +74,7 @@
     "href": "05-discussion.html",
     "title": "5  General Discussion",
     "section": "",
-    "text": "Conclusion\nAcross four studies, I examined (a) what people regarded as evidence of a pregnancy-related crime and when they considered it sufficient for a search or arrest, (b) how abortion and gender attitudes related to these judgments, and (c) whether outcome knowledge changed evaluations of the earlier evidence, the detective’s decision, and the woman’s conduct.\nThe Fourth Amendment’s protection of privacy operates through limits on how officials investigate suspected crimes (Joh, 2022). In pregnancy-loss investigations, applying those limits requires commonsense inferences about conduct that various actors may interpret differently. Disagreement about what constitutes abortion (VandeVusse et al., 2023) and when a woman deserves blame may complicate those inferences.",
+    "text": "Conclusion\nAcross four studies, I examined (a) why ogres prefer to be left alone, (b) how donkeys decide when to stop talking, and (c) whether a princess who rescues herself still counts as rescued.\nThe swamp stays peaceful only as long as there are limits on who may enter it and why (Joh, 2022). Neighbors still disagree about what counts as an invitation (VandeVusse et al., 2023), and that disagreement keeps the ogre’s signs busy.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>General Discussion</span>"
     ]
@@ -104,18 +104,18 @@
     "href": "A-appendix.html",
     "title": "Appendix A — Sample Measures",
     "section": "",
-    "text": "Modified Abortion Attitudes Scale\nFourteen items rated on a 7-point scale (Sloan, 1983). The first three are shown.",
+    "text": "Swamp Attitudes Scale\nFourteen items rated on a 7-point scale (Sloan, 1983). The first three are shown.",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Sample Measures</span>"
     ]
   },
   {
-    "objectID": "A-appendix.html#modified-abortion-attitudes-scale",
-    "href": "A-appendix.html#modified-abortion-attitudes-scale",
+    "objectID": "A-appendix.html#swamp-attitudes-scale",
+    "href": "A-appendix.html#swamp-attitudes-scale",
     "title": "Appendix A — Sample Measures",
     "section": "",
-    "text": "1\n2\n3\n4\n5\n6\n7\n\n\n\n\nStrongly disagree\nDisagree\nSomewhat disagree\nNeither agree nor disagree\nSomewhat agree\nAgree\nStrongly agree\n\n\n\n\nThe Supreme Court was correct to strike down legal abortions in the United States. (Modified post-Dobbs in 2022.)\nAbortion is a good way of solving an unwanted pregnancy.\nA mother should feel obligated to bear a child she has conceived.",
+    "text": "1\n2\n3\n4\n5\n6\n7\n\n\n\n\nStrongly disagree\nDisagree\nSomewhat disagree\nNeither agree nor disagree\nSomewhat agree\nAgree\nStrongly agree\n\n\n\n\nVisitors should knock before entering a swamp.\nA talking donkey makes a long journey feel shorter.\nEvery ogre deserves a quiet place to live.",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Sample Measures</span>"
@@ -126,7 +126,7 @@
     "href": "A-appendix.html#participant-flow",
     "title": "Appendix A — Sample Measures",
     "section": "Participant Flow",
-    "text": "Participant Flow\nAppendix figures whose labels start with fig-app are numbered A1, A2, and so on (Figure A.1).\n\n\n\nFigure A1\nPilot Study 1 Participant Flow\n\n\n\n\nNote. Participants removed by the authenticity screen are shown beside the top box. Participants were randomly assigned to one of the four verdict conditions.\n\n\n\n\n\n\n\n\nSloan, L. A. (1983). Abortion attitude scale. Health Education, 14(3), 41–42. https://doi.org/10.1080/00970050.1983.10614403",
+    "text": "Participant Flow\nAppendix figures whose labels start with fig-app are numbered A1, A2, and so on (Figure A.1).\n\n\n\nFigure A1\nSwamp Survey Participant Flow\n\n\n\n\nNote. A placeholder figure. Participants were randomly assigned to one of four locations.\n\n\n\n\n\n\n\n\nSloan, L. A. (1983). Abortion attitude scale. Health Education, 14(3), 41–42. https://doi.org/10.1080/00970050.1983.10614403",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Sample Measures</span>"

@@ -1,13 +1,13 @@
 # Psychological Background {#sec-psych}
 
-The hindsight bias refers to the tendency for individuals with outcome knowledge to claim that they would have estimated a probability of occurrence for the reported outcome that is higher than they would have estimated in foresight, without the outcome information [@hawkins_hastie90; @roese_vohs12, pp. 411–412]. In an early empirical demonstration of the bias, @fischhoff75 provided individuals with a short story that had four possible outcomes. Roese and Vohs [-@roese_vohs12] identified a hierarchical organization of its components (pp. 412–413; see @fig-hindsight-bias).
+Once the dragon had been calmed, everyone in Far Far Away claimed to have seen the ending coming all along [@hawkins_hastie90; @roese_vohs12, pp. 411–412]. In an early account, @fischhoff75 described a donkey who insisted he had predicted every turn of the journey. Roese and Vohs [-@roese_vohs12] sorted such claims into layers, one inside the next (pp. 412–413; see @fig-conceptual-model).
 
-::: {#fig-hindsight-bias}
+::: {#fig-conceptual-model}
 
-![](figures/hindsight-bias.png){fig-alt="Three-column conceptual diagram. Motivational needs and metacognitive fluency point to foreseeability; cognitive sense-making points to inevitability; and knowledge updating and recollection point to memory distortion. Foreseeability points to overconfidence and myopia, while inevitability also points to myopia. Memory distortion has no outgoing arrow." width="100%"}
+![](figures/conceptual-model.png){fig-alt="Diagram with four boxes. Unexpected visitors point to swamp disruption, which points to quest begins. Donkey's commentary, above, also points to swamp disruption." width="85%"}
 
-*Note.* The model shows the inputs, levels of hindsight bias, and consequences. Adapted from @roese_vohs12.
+*Note.* A placeholder figure. Replace it with your own.
 
-A Model of Hindsight Bias
+A Model of Swamp Disruption
 
 :::

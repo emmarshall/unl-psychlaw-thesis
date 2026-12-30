@@ -1,6 +1,6 @@
 # Sample Measures {#sec-appA .unl-instrument-lists}
 
-## Modified Abortion Attitudes Scale {.unnumbered}
+## Swamp Attitudes Scale {.unnumbered}
 
 Fourteen items rated on a 7-point scale [@sloan83]. The first three are shown.
 
@@ -8,9 +8,9 @@ Fourteen items rated on a 7-point scale [@sloan83]. The first three are shown.
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Strongly disagree | Disagree | Somewhat disagree | Neither agree nor disagree | Somewhat agree | Agree | Strongly agree |
 
-1. The Supreme Court was correct to strike down legal abortions in the United States. (Modified post-*Dobbs* in 2022.)
-2. Abortion is a good way of solving an unwanted pregnancy.
-3. A mother should feel obligated to bear a child she has conceived.
+1. Visitors should knock before entering a swamp.
+2. A talking donkey makes a long journey feel shorter.
+3. Every ogre deserves a quiet place to live.
 
 ## Participant Flow {.unnumbered}
 
@@ -18,11 +18,11 @@ Appendix figures whose labels start with `fig-app` are numbered A1, A2, and so o
 
 ::: {#fig-appA-flow}
 
-![](figures/participant-flow.png){fig-alt="Flow diagram of participants from recruitment through random assignment to four verdict conditions, with participants removed by the authenticity screen shown beside the top box." width="100%"}
+![](figures/participant-flow.png){fig-alt="Flow diagram. 130 residents were assessed for eligibility and 10 were excluded for wandering off to Duloc. The remaining 120 were randomized to four locations of 30 each: the swamp, the castle, the dragon's keep, and Far Far Away. All 120 were analyzed." width="90%"}
 
-*Note.* Participants removed by the authenticity screen are shown beside the top box. Participants were randomly assigned to one of the four verdict conditions.
+*Note.* A placeholder figure. Participants were randomly assigned to one of four locations.
 
-Pilot Study 1 Participant Flow.
+Swamp Survey Participant Flow.
 
 :::
 
