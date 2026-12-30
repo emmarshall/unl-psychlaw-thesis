@@ -1,12 +1,12 @@
 # unl-thesis
 
-A Quarto book template for a University of Nebraska–Lincoln thesis or dissertation in APA 7th edition style. One set of Quarto files renders to three matching versions:
+A Quarto book template for a dissertation in the [Law-Psychology Program](https://lawpsychology.unl.edu/) at the University of Nebraska–Lincoln, which requires both APA 7th edition style and Bluebook citation of legal authorities. It works for any UNL thesis or dissertation in APA style. One set of Quarto files renders to three matching versions:
 
 - a **website** (HTML) with a landing page, chapter navigation, and PDF and Word download links;
 - a **PDF** with the UNL title page, front matter, margins, page numbering, and APA headings, captions, and Notes;
 - a **Word** file with the same formatting, for committee review and tracked changes.
 
-It also renders a de-identified PDF for masked review, and formats court cases, statutes, and constitutional provisions in APA style from Zotero entries.
+It also renders a de-identified PDF for masked review. Court cases, statutes, and constitutional provisions are formatted from ordinary Zotero entries in Bluebook form, as APA 7 directs for legal references, by `apa-law.csl`.
 
 The template was built for Emma W. Marshall's dissertation, *What to Suspect When They're Expecting* (University of Nebraska–Lincoln, 2026), and the sample chapters are short excerpts from it.
 
